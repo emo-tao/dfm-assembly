@@ -1,0 +1,21 @@
+# Keep project data, designs and local runs out of the public examples.
+/private/
+/input/
+/output/
+*.step
+*.stp
+*.sldprt
+*.sldasm
+*.slddrw
+*.dwg
+*.dxf
+*.pdf
+*.zip
+*.log
+*.py[cod]
+__pycache__/
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
