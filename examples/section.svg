@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="600" viewBox="0 0 1180 600" role="img" aria-labelledby="title desc">
+<title id="title">抽屉两端都能放下，途中却会卡住</title>
+<desc id="desc">抽屉沿 X 轴从 0 推到 120 mm。中心位于 36 mm 到 66 mm 之间时与限位块相交，端点仅接触。</desc>
+<rect width="1180" height="600" fill="#f5f9f8"/>
+<g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#113c40" font-size="22">
+<text x="42" y="61" font-size="33" font-weight="700">抽屉两端都能放下，途中却会卡住</text>
+<path d="M42 88H1136" stroke="#c5d8d7" stroke-width="2"/>
+<g font-size="21">
+<rect x="775" y="40" width="22" height="22" fill="#107e74"/><text x="807" y="59">抽屉</text>
+<rect x="880" y="40" width="22" height="22" fill="#f5a349"/><text x="912" y="59">限位块</text>
+<rect x="1008" y="40" width="22" height="22" fill="#a0b5b7"/><text x="1040" y="59">托板</text>
+</g>
+<path d="M588 105V468" stroke="#d2832a" stroke-width="2" stroke-dasharray="4 7"/>
+<g transform="translate(0 217)">
+<text x="42" y="-68" font-size="25" font-weight="700" fill="#0c645c">起点</text>
+<text x="42" y="-31" font-size="21">x = 0 mm</text>
+<rect x="192" y="-12" width="930" height="12" fill="#a0b5b7"/>
+<rect x="210" y="-84" width="144" height="72" fill="#107e74"/>
+<path d="M282 -72v48" stroke="#c8f7e7" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="570" y="-108" width="36" height="30" fill="#f5a349"/>
+
+</g>
+<g transform="translate(0 347)">
+<text x="42" y="-68" font-size="25" font-weight="700" fill="#b23925">途中</text>
+<text x="42" y="-31" font-size="21">x = 51 mm</text>
+<rect x="192" y="-12" width="930" height="12" fill="#a0b5b7"/>
+<rect x="516" y="-84" width="144" height="72" fill="#107e74"/>
+<path d="M588 -72v48" stroke="#c8f7e7" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="570" y="-108" width="36" height="30" fill="#f5a349"/>
+<rect x="570" y="-84" width="36" height="6" fill="#ae2712"/><path d="M606 -81h79l23 23h19" stroke="#ae2712" stroke-width="2" fill="none"/><text x="740" y="-49" fill="#ae2712" font-weight="700">高度方向重叠 1 mm</text>
+</g>
+<g transform="translate(0 477)">
+<text x="42" y="-68" font-size="25" font-weight="700" fill="#0c645c">终点</text>
+<text x="42" y="-31" font-size="21">x = 120 mm</text>
+<rect x="192" y="-12" width="930" height="12" fill="#a0b5b7"/>
+<rect x="930" y="-84" width="144" height="72" fill="#107e74"/>
+<path d="M1002 -72v48" stroke="#c8f7e7" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="570" y="-108" width="36" height="30" fill="#f5a349"/>
+
+</g>
+<text x="42" y="540" font-size="20">中心位置 x</text>
+<path d="M282 531H1002" stroke="#689595" stroke-width="5"/>
+<path d="M498 531H678" stroke="#ba3a20" stroke-width="9"/>
+<path d="M282 523v16M1002 523v16" stroke="#376465" stroke-width="3"/>
+<g fill="#f5f9f8" stroke="#ba3a20" stroke-width="4"><circle cx="498" cy="531" r="8"/><circle cx="678" cy="531" r="8"/></g>
+<g text-anchor="middle"><text x="282" y="572">0</text><text x="498" y="572">36</text><text x="678" y="572">66</text><text x="1002" y="572">120</text>
+<text x="588" y="516" fill="#ae2712" font-weight="700">干涉区间</text></g>
+<text x="1062" y="538">mm</text>
+</g>
+</svg>
